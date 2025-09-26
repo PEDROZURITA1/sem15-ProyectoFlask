@@ -1,13 +1,13 @@
 body {
-    background-color: #1a044e;
+    background-color: #ace2e1;
     font-family: 'Segoe UI', Arial, sans-serif;
-    color: #f6f5f5;
+    color: #141212;
     text-align: center;
     padding-top: 50px;
 }
 
 h1, h2 {
-    color: #effd54;
+    color: #bb3808;
     margin-bottom: 20px;
 }
 
@@ -138,4 +138,12 @@ form input {
     display: inline;
     margin: 0;
     padding: 0;
+}
+
+.footer-autor {
+    color: #0b031d; /* Cambia este valor por el color que prefieras */
+}
+
+.texto-almacen {
+    color: #160a28; /* Cambia este valor por el color que prefieras */
 }

@@ -1,9 +1,9 @@
 {% extends "base.html" %}
-{% block title %}Inicio{% endblock %}
+{% block title %}PedroZurita{% endblock %}
 {% block content %}
     <div class="text-center mt-5">
         <h1 class="mb-4 display-4 fw-bold text-warning">Bienvenido al Sistema de Inventario</h1>
-        <p class="lead mb-4">Gestiona los productos de tu almacén de forma sencilla.</p>
+        <p class="lead mb-4 texto-almacen">Gestiona los productos de tu almacén.</p>
         <div class="d-flex justify-content-center gap-3 mb-4">
             <a href="{{ url_for('inventario') }}" class="btn btn-success btn-lg">Ver Inventario</a>
             <a href="{{ url_for('usuarios') }}" class="btn btn-primary btn-lg">Gestionar Usuarios</a>
@@ -15,7 +15,7 @@
         </div>
         <footer class="text-center text-muted mt-5">
             <hr>
-            <p>Elaborado por Jorge Diaz &copy; 2025</p>
+            <p class="footer-autor">Elaborado por Pedro Zurita &copy; 2025</p>
         </footer>
     </div>
 {% endblock %}
